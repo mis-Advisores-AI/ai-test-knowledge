@@ -1,0 +1,17 @@
+[
+  {
+    "id": "refund_policy",
+    "title": "Refund Policy",
+    "content": "Customers can request a refund within 14 days of purchase."
+  },
+  {
+    "id": "shipping_policy",
+    "title": "Shipping Policy",
+    "content": "Orders are shipped within 48 hours inside Saudi Arabia."
+  },
+  {
+    "id": "support_hours",
+    "title": "Support Hours",
+    "content": "Customer support is available from Sunday to Thursday, 9am to 6pm."
+  }
+]
